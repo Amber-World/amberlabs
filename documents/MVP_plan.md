@@ -1,0 +1,19 @@
+- Winterlabs-eque crafting table
+- Diegetic/physical furnace/smoker
+- Multiblock workstations (preset shape or needs xyz blocks)
+    - Cost a lot to make (think vanilla beacon)
+    - Updagradeable for unlocking tech
+    - Different multiblocks per type of work
+    - For complex crafts embed crafting table 
+    - For 1-1 conversions, diegetic stuff
+- Localized resources
+    - Ore veins
+    - *(optional)* Custom biomes for trees/crops/animals
+- Smaller inventory
+- Faster rail
+- Buffed mobs (block breaking, buff damage/health/speed, moon phase)
+- Longer days / shorter nights
+- Healing rework
+- Chat rework (no global metagaming)
+- Food rot
+- Steal banana's gravity
