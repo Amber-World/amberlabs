@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "amberlabs",
+  "version": "${version}",
+  "name": "AmberLabs",
+  "description": "Makes the leaves during winter white instead of brown",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/amberlabs/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.amberworld.amberlabs.client.AmberlabsDataGenerator"
+    ],
+    "client": [
+      "org.amberworld.amberlabs.client.AmberlabsClient"
+    ],
+    "main": [
+      "org.amberworld.amberlabs.Amberlabs"
+    ]
+  },
+  "mixins": [
+    "amberlabs.mixins.json",
+    {
+      "config": "amberlabs.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
