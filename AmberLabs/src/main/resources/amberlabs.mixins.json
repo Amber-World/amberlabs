@@ -4,6 +4,8 @@
   "package": "org.amberworld.amberlabs.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "InventorySizeReduction",
+    "InventoryMenuSizeReduction"
   ],
   "injectors": {
     "defaultRequire": 1
