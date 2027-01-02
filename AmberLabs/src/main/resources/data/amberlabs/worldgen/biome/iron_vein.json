@@ -11,7 +11,8 @@
   },
   "carvers": [
     "minecraft:cave",
-    "minecraft:cave_extra_underground"
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
   ],
   "downfall": 0.3,
   "effects": {
@@ -26,7 +27,6 @@
       "minecraft:amethyst_geode"
     ],
     [
-      "minecraft:monster_room_deep"
     ],
     [],
     [],

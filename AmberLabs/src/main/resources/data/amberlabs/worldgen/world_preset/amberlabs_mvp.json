@@ -205103,12 +205103,39 @@
                 ],
                 "offset": 0,
                 "temperature": [
-                  0,
+                  0.1,
                   0.3
                 ],
                 "weirdness": [
                   -1,
-                  -0.7
+                  -0.8
+                ]
+              }
+            },
+            {
+              "biome": "amberlabs:copper_caves",
+              "parameters": {
+                "continentalness": [
+                  0,
+                  1
+                ],
+                "depth": 0.1,
+                "erosion": [
+                  0,
+                  1
+                ],
+                "humidity": [
+                  -1,
+                  1
+                ],
+                "offset": 0,
+                "temperature": [
+                  0.1,
+                  0.3
+                ],
+                "weirdness": [
+                  -1,
+                  -0.8
                 ]
               }
             },
@@ -205130,12 +205157,39 @@
                 ],
                 "offset": 0,
                 "temperature": [
-                  -0.5,
-                  0
+                  -0.4,
+                  -0.2
                 ],
                 "weirdness": [
                   -1,
-                  -0.7
+                  -0.8
+                ]
+              }
+            },
+            {
+              "biome": "amberlabs:iron_caves",
+              "parameters": {
+                "continentalness": [
+                  0,
+                  1
+                ],
+                "depth": 0.1,
+                "erosion": [
+                  -1,
+                  0
+                ],
+                "humidity": [
+                  -1,
+                  0
+                ],
+                "offset": 0,
+                "temperature": [
+                  -0.4,
+                  -0.2
+                ],
+                "weirdness": [
+                  -1,
+                  -0.8
                 ]
               }
             },
@@ -205157,12 +205211,39 @@
                 ],
                 "offset": 0,
                 "temperature": [
-                  0.3,
-                  1
+                  0.6,
+                  0.8
                 ],
                 "weirdness": [
                   -1,
-                  -0.7
+                  -0.8
+                ]
+              }
+            },
+            {
+              "biome": "amberlabs:gold_caves",
+              "parameters": {
+                "continentalness": [
+                  0,
+                  1
+                ],
+                "depth": 0.1,
+                "erosion": [
+                  0,
+                  1
+                ],
+                "humidity": [
+                  -1,
+                  0
+                ],
+                "offset": 0,
+                "temperature": [
+                  0.6,
+                  0.8
+                ],
+                "weirdness": [
+                  -1,
+                  -0.8
                 ]
               }
             },
@@ -205184,12 +205265,39 @@
                 ],
                 "offset": 0,
                 "temperature": [
-                  -1,
-                  -0.5
+                  -0.8,
+                  -0.6
                 ],
                 "weirdness": [
                   -1,
-                  -0.7
+                  -0.8
+                ]
+              }
+            },
+            {
+              "biome": "amberlabs:diamond_caves",
+              "parameters": {
+                "continentalness": [
+                  0,
+                  1
+                ],
+                "depth": 0.1,
+                "erosion": [
+                  -1,
+                  0
+                ],
+                "humidity": [
+                  -1,
+                  1
+                ],
+                "offset": 0,
+                "temperature": [
+                  -0.8,
+                  -0.6
+                ],
+                "weirdness": [
+                  -1,
+                  -0.8
                 ]
               }
             }
